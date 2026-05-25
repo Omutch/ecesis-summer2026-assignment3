@@ -1,0 +1,9 @@
+metric,value
+dayzer_bus_records,10799
+panorama_bus_records,10233
+candidate_pairs_scored,309613
+final_matches,10799
+high_confidence_matches,67
+medium_confidence_matches,4376
+low_confidence_matches,5607
+very_low_confidence_matches,749
